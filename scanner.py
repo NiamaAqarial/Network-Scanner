@@ -50,7 +50,7 @@ def print_scan_results(scanner, ip):
             print(f"Port {port}: {state} ({service})")
 
 def main():
-    print("Welcome to Enhanced Nmap Automation Tool")
+    print("Welcome to Nmap Automation Tool")
     print("<" + "-" * 40 + ">")
     
     try:
