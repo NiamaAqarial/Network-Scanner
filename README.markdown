@@ -27,8 +27,8 @@ The Enhanced Nmap Automation Tool is a Python-based network scanner that automat
 ## Installation
 1. Clone or download this repository:
    ```bash
-   git clone <repository-url>
-   cd <repository-directory>
+   git clone https://github.com/NiamaAqarial/Network-Scanner.git
+   cd Network-Scanner
    ```
 2. Install the required Python library:
    ```bash
